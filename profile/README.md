@@ -2,6 +2,8 @@
 
 [米默官网 · Website](https://mimo.work)　·　[开源写作模板 · Writing templates](https://github.com/mimonovel/long-form-novel-templates)
 
+**[v1.0.0](https://github.com/mimonovel/long-form-novel-templates/releases/tag/v1.0.0)**　·　[下载简体中文版 ZIP](https://github.com/mimonovel/long-form-novel-templates/releases/download/v1.0.0/long-form-novel-templates-v1.0.0-zh-CN.zip)　·　[Download English ZIP](https://github.com/mimonovel/long-form-novel-templates/releases/download/v1.0.0/long-form-novel-templates-v1.0.0-en.zip)
+
 ## 写到下一章，接得上前文
 
 第三章里，主角把铜钥匙交给了妹妹。到了第三十章，主角要打开那扇门。**钥匙还在谁手里？主角知道门后有什么吗？**
